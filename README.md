@@ -10,7 +10,3 @@ A comprehensive real-time dynamic pricing system that uses web scraping, custome
 - **RESTful API**: Complete API for managing products and pricing decisions
 - **Automated Data Pipeline**: Continuous data collection and model retraining
 
-## Quick Start
-
-### 1. Installation
-
